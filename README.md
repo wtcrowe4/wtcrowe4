@@ -23,7 +23,7 @@
 
 Full-stack developer and technical operations lead for a B2B e-commerce manufacturer. I build production web apps, internal platforms, business-system integrations, and self-hosted AI automation, and I run the infrastructure they deploy to.
 
-## 🛠️ Recent work (shipped, for a real company)
+## 🛠️ Recent production work
 
 - **Test Standards Hub**: internal platform (React/Vite · Express · Prisma/PostgreSQL) that turns orders into manufacturing outputs: **3,800+ auto-generated NIST-traceable certificates** (~450 hours of manual work eliminated), engraving SVGs, and STL files for the CNC machine. Certificates are signed with pyHanko for tamper-evident verification.
 - **Self-hosted AI agents**: 6 production agents (order processing, PO parsing, email triage, document handling, CNC G-code) on LangGraph + custom Python, served on vLLM/Ollama at zero per-call API cost, with pgvector RAG and Langfuse tracing.
